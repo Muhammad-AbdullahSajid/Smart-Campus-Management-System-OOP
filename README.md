@@ -6,10 +6,10 @@ A C++17 Object-Oriented Programming project for HITEC University. SCMS demonstra
 
 | Field | Details |
 | --- | --- |
-| Students | Abdul Saboor, Abdullah Sajjid |
+| Students | Muhammad Abdullah Sajid, Abdul Saboor |
 | Roll Numbers | 25-CS-156, 25-CS-026 |
 | Course | Object Oriented Programming |
-| Instructor | Mohsin Shahzad |
+| Instructor | Sir Mohsin Shahzad |
 | University | HITEC University |
 | Language | C++17 |
 
@@ -123,4 +123,4 @@ Professional documentation is available under `docs/`. UML source and rendered i
 
 ## Author Information
 
-Prepared by Abdul Saboor and Abdullah Sajjid for Object Oriented Programming at HITEC University under the supervision of Mohsin Shahzad.
+Prepared by Muhammad Abdullah Sajid and Abdul Saboor for Object Oriented Programming at HITEC University under the supervision of Sir Mohsin Shahzad.
